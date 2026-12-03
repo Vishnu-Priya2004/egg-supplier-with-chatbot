@@ -1,2 +1,2 @@
-# egg-supplier-with-chatbot
+# egg-supplier stock-with-chatbot
 chatbot
